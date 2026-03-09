@@ -1,0 +1,29 @@
+$primary-color: #2563eb;
+$secondary-color: #1d4ed8;
+$accent-color: #f59e0b;
+$text-color: #1e293b;
+$text-light: #64748b;
+$background-color: #f8fafc;
+$white: #ffffff;
+$footer-bg: #0f172a;
+
+$font-family: 'Segoe UI', Arial, sans-serif;
+
+$container-width: 1140px;
+$gutter: 20px;
+
+$radius-sm: 6px;
+$radius-md: 12px;
+
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+$shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.18);
+
+$transition: 0.3s ease;
+
+$breakpoints: (
+  "sm": 576px,
+  "md": 768px,
+  "lg": 992px,
+  "xl": 1200px
+);
